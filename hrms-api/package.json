@@ -1,0 +1,30 @@
+{
+  "name": "hrms-api",
+  "version": "1.0.0",
+  "description": "HRMS Backend API - Node.js Express SQL Server",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node scripts/seed-admin.js",
+    "fix-admin": "node scripts/fix-admin-role.js",
+    "repair-orphans": "node scripts/repair-orphan-users.js",
+    "seed:demo": "node scripts/seed-demo-data.js",
+    "seed:all": "node scripts/seed-admin.js && node scripts/seed-demo-data.js && node scripts/repair-orphan-users.js",
+    "test:db": "node scripts/test-db-connection.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "msnodesqlv8": "^5.2.0",
+    "mssql": "^11.0.1",
+    "multer": "^1.4.5-lts.1",
+    "odbc": "^2.5.0"
+  }
+}
